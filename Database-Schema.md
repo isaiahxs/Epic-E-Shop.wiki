@@ -1,4 +1,6 @@
-Schema Diagram:
+ # **Schema Diagram**
+
+![image](https://github.com/isaiahxs/Epic-E-Shop/assets/107521578/64a8b14a-dd28-4718-a69a-3f487f286855)
 
 ## `users`
 
