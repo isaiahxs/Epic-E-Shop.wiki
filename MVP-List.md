@@ -11,13 +11,16 @@ Epic-E-Shop is a website for users to browse, like, and purchase virtual items f
 
 2. Shop
    - All users can browse the store and view item details.
-   - Logged-in users can add items to their cart, wishlist, and set reminders for upcoming items.
-   - Logged-in users can remove items from their cart and wishlist.
+   - Logged-in users can:
+     - Add items to cart
+     - Update quantity of item in cart
+     - Remove item from cart
 
 3. Liking Items and Shop Rotation
-   - Logged-in users can like items in the shop.
-   - Logged-in users can unlike previously liked items.
-   - All users can view the number of likes an item has received.
+   - Logged-in users can like/dislike items in the shop.
+   - Logged-in users can remove like/dislike from previously liked/disliked items.
+   - Logged-in users can change their like to a dislike or vice versa.
+   - All users can view the number of likes an item/rotation has received.
    - All users can view the current shop rotation and the items included.
 
 4. Wish-lists
@@ -28,11 +31,12 @@ Epic-E-Shop is a website for users to browse, like, and purchase virtual items f
 
 5. Reminders
    - Logged-in users can set reminders for upcoming items in the shop rotation.
+   - Logged-in users can update how long they want the reminder to be active for.
    - Logged-in users can remove set reminders.
-   - Logged-in users will receive notifications at the set reminder time.
+   - Logged-in users will receive notifications when that item returns to the shop rotation.
 
 6. Comments (Bonus Feature)
-   - Logged-in users can comment on items.
+   - Logged-in users can comment on items/rotation.
    - Logged-in users can view, edit, and delete their own comments.
    - All users can view comments on items.
 
