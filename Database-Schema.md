@@ -1,6 +1,6 @@
  # **Schema Diagram**
 
-![image](https://github.com/isaiahxs/Epic-E-Shop/assets/107521578/1d6e6bbb-7c3e-4868-b8a3-3deeb0c0eab8)
+![image](https://github.com/isaiahxs/Epic-E-Shop/assets/107521578/bfb9d204-25e1-46ac-b93f-14ec6e749746)
 
 
 ## `users`
@@ -66,6 +66,7 @@
 | user_id       | integer   | not null, foreign key |
 | item_id       | string    | not null, foreign key |
 | reminder_time | datetime  | not null              |
+| duration      | string    | not null              |
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
 
