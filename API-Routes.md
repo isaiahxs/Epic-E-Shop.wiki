@@ -31,11 +31,42 @@ Response:
 }
 ```
 
-#### Get the Current User
+### Log In a User
+- Method: POST
+- URL: `/api/users/login`
+- Body: 
+Request 
+```json
+{
+  "username": "string",
+  "password": "string"
+}
+```
+
+Response:
+```json
+{
+  "id": "int",
+  "username": "string",
+  "token": "string"
+}
+```
+
+### Log out a User
+```
+- Method: POST
+- URL: `/api/users/logout`
+- Body: None
+Response: None (or HTTP 204 No Content)
+```
+
+### Get the Current User
 
 - Method: GET
 - URL: `/api/session`
-- Body:
+- Body: None
+
+Response:
 ```json
 {
   "session": { 
@@ -63,7 +94,7 @@ Response:
 ### Get all Items
 - Method: GET
 - URL: `/api/items`
-- Body: 
+- Body: None
 
 Response 
 ```json
@@ -92,7 +123,7 @@ Response
 ```
 - Method: GET
 - URL: `/api/items/{itemId}`
-- Body: 
+- Body: None
 ```
 Response: 
 ```json
@@ -114,7 +145,7 @@ Response:
 ```
 
 ## Cart Management
-#### Add an Item to Cart
+### Add an Item to Cart
 ```
 - Method: POST
 - URL: `/api/cart`
@@ -138,7 +169,7 @@ Response:
 }
 ```
 
-#### Update an Item in Cart
+### Update an Item in Cart
 ```
 - Method: PUT
 - URL: `/api/cart/{cartId}`
@@ -160,7 +191,7 @@ Response:
 }
 ```
 
-#### Delete an Item from Cart
+### Delete an Item from Cart
 ```
 - Method: DELETE
 - URL: `/api/cart/{cartId}`
@@ -169,7 +200,7 @@ Response: None (or HTTP 204 No Content)
 ```
 
 ## Wish-list Management
-#### Add an Item to Wish-list
+### Add an Item to Wish-list
 - Method: POST
 - URL: `/api/wishlist`
 - Body: 
@@ -192,7 +223,7 @@ Response:
 }
 ```
 
-#### Update an Item in Wishlist
+### Update an Item in Wishlist
 ```
 - Method: PUT
 - URL: `/api/wishlist/{wishlistId}`
@@ -214,7 +245,7 @@ Response:
 }
 ```
 
-#### Delete an Item from Wishlist
+### Delete an Item from Wishlist
 ```
 - Method: DELETE
 - URL: `/api/wishlist/{wishlistId}`
@@ -223,7 +254,7 @@ Response: None (or HTTP 204 No Content)
 ```
 ## Reminders Management
 
-#### Add a Reminder
+### Add a Reminder
 - Method: POST
 - URL: `/api/reminders`
 - Body: 
@@ -246,7 +277,7 @@ Response:
 }
 ```
 
-#### Update a Reminder
+### Update a Reminder
 ```
 - Method: PUT
 - URL: `/api/reminders/{reminderId}`
@@ -268,7 +299,7 @@ Response:
 }
 ```
 
-#### Delete a Reminder
+### Delete a Reminder
 ```
 - Method: DELETE
 - URL: `/api/reminders/{reminderId}`
@@ -277,7 +308,7 @@ Response: None (or HTTP 204 No Content)
 ```
 
 ## Comments Management
-#### Add a Comment
+### Add a Comment
 - Method: POST
 - URL: `/api/comments`
 - Body: 
@@ -290,7 +321,7 @@ Request
 }
 ```
 
-#### Update a Comment
+### Update a Comment
 ```
 - Method: PUT
 - URL: `/api/comments/{commentId}`
@@ -312,7 +343,7 @@ Response:
 }
 ```
 
-#### Delete a Comment
+### Delete a Comment
 ```
 - Method: DELETE
 - URL: `/api/comments/{commentId}`
@@ -321,7 +352,7 @@ Response: None (or HTTP 204 No Content)
 ```
 
 ## Likes Management
-#### Add a Like
+### Add a Like
 - Method: POST
 - URL: `/api/likes`
 - Body: 
@@ -344,7 +375,7 @@ Response:
 }
 ```
 
-#### Update a Like
+### Update a Like
 ```
 - Method: PUT
 - URL: `/api/likes/{likeId}`
@@ -366,7 +397,7 @@ Response:
 }
 ```
 
-#### Delete a Like
+### Delete a Like
 ```
 - Method: DELETE
 - URL: `/api/likes/{likeId}`
@@ -375,7 +406,7 @@ Response: None (or HTTP 204 No Content)
 ```
 
 ## Shop Sections Management
-#### Get all Shop Sections
+### Get all Shop Sections
 - Method: GET
 - URL: `/api/shop_sections`
 - Body: None
@@ -392,7 +423,7 @@ Response
 ```
 
 ## Section Items Management
-#### Get all Items in a Section
+### Get all Items in a Section
 ```
 - Method: GET
 - URL: `/api/section_items/{sectionId}`
