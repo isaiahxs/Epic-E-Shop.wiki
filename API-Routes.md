@@ -366,7 +366,7 @@ Request
 ```
 
 Response:
-```
+```json
 {
   "id": "int",
   "userId": "int",
