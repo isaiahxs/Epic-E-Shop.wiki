@@ -83,6 +83,41 @@ Response:
           "price": "float",
           "quantity": "int"
         }]
+      },
+      "wishlist": {
+        "items": [{
+          "id": "int",
+          "productName": "string",
+          "priority": "int"
+        }]
+      },
+      "reminders": {
+        "items": [{
+          "id": "int",
+          "productName": "string",
+          "reminder_time": "datetime",
+          "duration": "string"
+        }]
+      },
+      "inventory": {
+        "items": [{
+          "id": "int",
+          "productName": "string"
+        }]
+      },
+      "likes": {
+        "items": [{
+          "id": "int",
+          "productName": "string",
+          "value": "boolean"
+        }]
+      },
+      "comments": {
+        "items": [{
+          "id": "int",
+          "productName": "string",
+          "content": "text"
+        }]
       }
     }
   }
