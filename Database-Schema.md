@@ -21,6 +21,7 @@
 | column name | data type | details |
 |-------------|-----------|-----------------------|
 | id          | string    | not null, primary key |
+| item_id     | string    | not null, unique      |
 | name        | string    | not null              |
 | price       | string    | not null              |
 | images      | json      | not null              |
@@ -80,7 +81,7 @@
 | id            | integer   | not null, primary key |
 | user_id       | integer   | not null, foreign key |
 | item_id       | string    | not null, foreign key |
-| content       | text      | not null              |
+| text          | text      | not null              |
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
 
